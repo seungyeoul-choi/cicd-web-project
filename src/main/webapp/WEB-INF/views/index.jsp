@@ -10,6 +10,7 @@
             <h2>Today is
                 <fmt:formatDate value="${today}" pattern="yyyy-MM-dd" />
             </h2>
+            <h3>Version: 1.0</h3>
         </body>
 
         </html>
